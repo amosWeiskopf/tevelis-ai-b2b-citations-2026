@@ -4,6 +4,7 @@
 **Publisher:** [Tevelis Research](https://tevelis.com/) (Tevelis Limited, Cyprus)
 **Author:** [Amos Weiskopf](https://tevelis.com/amos/)
 **Interactive Explorer and Full Report:** [https://tevelis.com/research/ai-b2b-citations/](https://tevelis.com/research/ai-b2b-citations/)
+**Zenodo DOI:** [10.5281/zenodo.24877545](https://doi.org/10.5281/zenodo.24877545)
 **License:** CC-BY-4.0
 
 ## Summary

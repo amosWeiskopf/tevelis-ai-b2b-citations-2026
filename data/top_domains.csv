@@ -1,0 +1,596 @@
+rank,domain,source_type,total_appearances,raw_url_citations,unique_prompts,engines_count,chatgpt,claude,gemini,perplexity,top_categories,sample_url
+1,cascadeinsights.com,Consultancy & Vendor Sites,9,11,5,4,3,1,1,4,Competitive Intelligence,https://www.cascadeinsights.com/competitive-intelligence-companies
+2,wisernotify.com,Consultancy & Vendor Sites,8,10,4,3,2,2,0,4,CRO,https://wisernotify.com/blog/best-conversion-rate-optimization-agencies/
+3,beomniscient.com,Consultancy & Vendor Sites,7,13,5,2,0,3,0,4,B2B SEO & AI Search; CRO,https://beomniscient.com/blog/geo-agencies/
+4,linkedin.com,Community & UGC,7,10,7,2,0,1,0,6,Commercial Due Diligence; CRO; Software & AI Development,https://www.linkedin.com/company/luminii-consulting
+5,waveup.com,Consultancy & Vendor Sites,7,8,5,2,0,3,0,4,Commercial Due Diligence; OSINT & Investigations; Competitive Intelligence,https://waveup.com/blog/top-10-due-diligence-consulting-companies/
+6,directiveconsulting.com,Consultancy & Vendor Sites,6,9,5,4,1,2,1,2,B2B SEO & AI Search; CRO; Data Engineering,https://directiveconsulting.com/services/generative-engine-optimization-agency/
+7,osint-s.com,Consultancy & Vendor Sites,6,17,3,3,1,2,0,3,OSINT & Investigations,https://www.osint-s.com/services/due-diligence/
+8,agencycluster.com,Consultancy & Vendor Sites,6,9,5,3,1,1,0,4,Data Engineering; Software & AI Development; CRO,https://www.agencycluster.com/business-intelligence-consulting-agencies
+9,greenbook.org,Consultancy & Vendor Sites,6,9,4,3,1,0,1,4,Competitive Intelligence,https://www.greenbook.org/company/Isurus-Market-Research-And-Consulting
+10,worldmetrics.org,Consultancy & Vendor Sites,6,10,6,2,0,5,0,1,OSINT & Investigations; Commercial Due Diligence; Competitive Intelligence,https://worldmetrics.org/service/commercial-due-diligence/
+11,gtmbrain.com,Consultancy & Vendor Sites,5,10,4,4,1,2,1,1,Commercial Due Diligence,https://gtmbrain.com/insights/commercial-due-diligence-firms-private-equity
+12,cybri.com,Consultancy & Vendor Sites,5,11,3,3,1,1,0,3,Cybersecurity & Pen Testing,https://cybri.com/blog/best-black-box-penetration-testing-companies/
+13,crai.com,Consultancy & Vendor Sites,5,5,3,3,3,1,0,1,OSINT & Investigations; Cybersecurity & Pen Testing,https://www.crai.com/services/investigations-and-compliance/due-diligence-business-intelligence/
+14,breakingb2b.com,Consultancy & Vendor Sites,4,5,4,4,1,1,1,1,B2B SEO & AI Search,https://www.breakingb2b.com/blog/best-seo-consulting-firms
+15,seocom.agency,Consultancy & Vendor Sites,4,5,1,4,1,1,1,1,Commercial Due Diligence,https://seocom.agency/en/services/seo-due-diligence/
+16,aimers.io,Consultancy & Vendor Sites,4,7,2,3,0,2,1,1,CRO,https://aimers.io/blog/top-conversion-rate-optimization-agencies
+17,chambers.com,Consultancy & Vendor Sites,4,21,3,2,3,1,0,0,OSINT & Investigations,https://chambers.com/downloads/rankings/483/professional-advisers-litigation-support-2020.pdf?utm_source=openai#page=53
+18,expertshortlist.com,Consultancy & Vendor Sites,4,10,2,2,0,2,0,2,CRO,https://expertshortlist.com/articles/experiment-development-agencies-existing-roadmap/
+19,cleverx.com,Consultancy & Vendor Sites,4,7,3,2,0,2,0,2,Competitive Intelligence; Commercial Due Diligence,https://cleverx.com/blog/best-expert-networks-for-private-equity/
+20,highflyers.media,Editorial & Trade Media,4,7,3,2,0,2,0,2,Competitive Intelligence,https://highflyers.media/best-choices/top-competitive-analysis-and-market-intelligence-agencies-in-2026/
+21,opinosis-analytics.com,Consultancy & Vendor Sites,4,7,2,2,0,2,0,2,Software & AI Development,https://www.opinosis-analytics.com/best-boutique-ai-consulting-companies/
+22,reverbico.com,Consultancy & Vendor Sites,4,5,4,2,0,1,0,3,Cybersecurity & Pen Testing; B2B SEO & AI Search; Data Engineering,https://reverbico.com/blog/top-enterprise-seo-agencies/
+23,zipdo.co,Consultancy & Vendor Sites,4,5,4,2,0,1,0,3,Competitive Intelligence; CRO; OSINT & Investigations,https://zipdo.co/service/competitive-research/
+24,deloitte.com,Consultancy & Vendor Sites,4,4,4,2,3,0,0,1,OSINT & Investigations; Commercial Due Diligence,https://www.deloitte.com/uk/en/services/consulting-financial/services/transaction-services-list.html
+25,youtube.com,Community & UGC,4,4,4,2,3,0,1,0,B2B SEO & AI Search; Software & AI Development; Cybersecurity & Pen Testing,https://www.youtube.com/watch?v=xQ7GYYHij1E&utm_source=openai
+26,gaugius.com,Consultancy & Vendor Sites,4,6,4,1,0,0,0,4,Competitive Intelligence; Data Engineering,https://gaugius.com/service/competitive-intelligence/
+27,stingrai.io,Consultancy & Vendor Sites,3,6,1,3,1,1,0,1,Cybersecurity & Pen Testing,https://www.stingrai.io/blog/penetration-testing-companies-new-york-2026
+28,housesofgrowth.com,Consultancy & Vendor Sites,3,5,1,3,1,1,0,1,B2B SEO & AI Search,https://www.housesofgrowth.com/post/european-seo-agencies
+29,saas-hackers.com,Consultancy & Vendor Sites,3,5,1,3,0,1,1,1,B2B SEO & AI Search,https://www.saas-hackers.com/top/b2b-saas-seo-consultants
+30,brandefense.io,Consultancy & Vendor Sites,3,3,1,3,1,1,0,1,OSINT & Investigations,https://brandefense.io/blog/brand-protection-companies/
+31,buriedwins.com,Consultancy & Vendor Sites,3,3,1,3,1,1,0,1,Competitive Intelligence,https://buriedwins.com/2026/06/12/klue-vs-clozd/
+32,johnmcalpin.com,Consultancy & Vendor Sites,3,3,1,3,1,1,0,1,Commercial Due Diligence,https://www.johnmcalpin.com/services/m-a-digital-due-diligence/
+33,managementconsulted.com,B2B Directories & Reviews,3,3,2,3,1,1,0,1,Commercial Due Diligence; Competitive Intelligence,https://managementconsulted.com/private-equity-consulting-firms/
+34,marketintelligencetools.com,Consultancy & Vendor Sites,3,3,1,3,1,1,0,1,Competitive Intelligence,https://marketintelligencetools.com/industries/b2b/
+35,bluwave.net,Consultancy & Vendor Sites,3,6,2,2,0,1,0,2,Commercial Due Diligence,https://bluwave.net/resources/commercial-diligence-resources-tight-timeline
+36,conversionrate.store,Consultancy & Vendor Sites,3,5,3,2,0,2,0,1,CRO,https://conversionrate.store/blog/best-cro-agencies-for-enterprise-companies
+37,ensun.io,Consultancy & Vendor Sites,3,5,2,2,0,1,0,2,Cybersecurity & Pen Testing; Competitive Intelligence,https://ensun.io/search/competitive-intelligence-for-b2b-companies
+38,g2.com,B2B Directories & Reviews,3,5,3,2,1,0,0,2,Competitive Intelligence; Cybersecurity & Pen Testing; OSINT & Investigations,https://www.g2.com/products/greyradius-consulting/competitors/alternatives
+39,axiobench.com,Consultancy & Vendor Sites,3,4,2,2,1,0,0,2,Competitive Intelligence,https://axiobench.com/service/competitive-intelligence/
+40,cbinsights.com,Editorial & Trade Media,3,4,3,2,0,2,0,1,OSINT & Investigations; Competitive Intelligence,https://www.cbinsights.com/company/b2b-international-1/alternatives-competitors
+41,geoagencyindex.com,Consultancy & Vendor Sites,3,4,2,2,1,0,0,2,B2B SEO & AI Search,https://geoagencyindex.com/technical-seo-agencies-for-b2b-services
+42,hackingthecaseinterview.com,Consultancy & Vendor Sites,3,4,2,2,0,2,0,1,Commercial Due Diligence; Data Engineering,https://www.hackingthecaseinterview.com/pages/top-private-equity-consulting-firms
+43,kroll.com,Consultancy & Vendor Sites,3,4,2,2,2,0,0,1,OSINT & Investigations; Cybersecurity & Pen Testing,https://www.kroll.com/en/business-challenges/compliance-and-regulation
+44,lorikeetsecurity.com,Consultancy & Vendor Sites,3,4,2,2,0,1,0,2,Cybersecurity & Pen Testing,https://lorikeetsecurity.com/blog/top-10-cyber-consulting-firms-2026
+45,pentestingproviders.com,Consultancy & Vendor Sites,3,4,2,2,0,1,0,2,Cybersecurity & Pen Testing,https://pentestingproviders.com/best/cloud-penetration-testing/usa
+46,pinggy.io,Consultancy & Vendor Sites,3,4,2,2,0,1,0,2,B2B SEO & AI Search,https://pinggy.io/blog/best-b2b-seo-agencies/
+47,brainhub.eu,Consultancy & Vendor Sites,3,3,2,2,0,0,1,2,Data Engineering,https://brainhub.eu/library/top-data-engineering-consulting-companies
+48,en.wikipedia.org,Reference & Official,3,3,3,2,2,1,0,0,Data Engineering; OSINT & Investigations; Cybersecurity & Pen Testing,https://en.wikipedia.org/wiki/Agile_Lab?utm_source=openai
+49,gartner.com,B2B Directories & Reviews,3,3,2,2,2,0,1,0,Software & AI Development,https://www.gartner.com/en/documents/8459645?utm_source=openai
+50,improvado.io,Consultancy & Vendor Sites,3,3,2,2,0,1,0,2,Competitive Intelligence,https://improvado.io/blog/32-best-competitive-intelligence-companies
+51,iternal.ai,Consultancy & Vendor Sites,3,3,2,2,0,2,0,1,Software & AI Development; Data Engineering,https://iternal.ai/best-ai-consulting-firms
+52,kpmg.com,Consultancy & Vendor Sites,3,3,2,2,2,0,0,1,OSINT & Investigations; Software & AI Development,https://kpmg.com/us/en/capabilities-services/advisory-services/forensic/corporate-intelligence/integrity-due-diligence.html
+53,marketingltb.com,Consultancy & Vendor Sites,3,3,3,2,1,2,0,0,CRO; B2B SEO & AI Search,https://marketingltb.com/blog/agency/best-b2b-seo-agencies/?utm_source=openai
+54,thebusinessrover.com,Consultancy & Vendor Sites,3,3,2,2,0,0,1,2,CRO,https://www.thebusinessrover.com/blog/cro-agencies
+55,thecssagency.com,Consultancy & Vendor Sites,3,3,2,2,0,1,0,2,CRO,https://www.thecssagency.com/blog/best-cro-agencies
+56,gitnux.org,Consultancy & Vendor Sites,3,11,3,1,0,3,0,0,CRO; Data Engineering,https://gitnux.org/service/cro-marketing/
+57,itpro.com,Consultancy & Vendor Sites,3,4,3,1,3,0,0,0,Cybersecurity & Pen Testing; Data Engineering,https://www.itpro.com/business/business-strategy/ai-projects-are-stalling-at-mid-market-firms-google-cloud-and-accenture-want-to-solve-that?utm_source=openai
+58,conversionteam.com,Consultancy & Vendor Sites,3,3,3,1,0,0,0,3,CRO,https://www.conversionteam.com/what-is-the-best-cro-agency-conversionteam/
+59,digitalreference.co,Consultancy & Vendor Sites,3,3,3,1,0,0,0,3,CRO; Cybersecurity & Pen Testing,https://www.digitalreference.co/insights/product-professionals/best-conversion-rate-optimization-consulting-services-in-the-usa
+60,growthmethod.com,Consultancy & Vendor Sites,3,3,3,1,0,0,3,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Ja-0TYHPGXGdkTEi2rriBpeNkthXj1zhlBZ4-8pAbiBXpeQqfs5RHRPQu0wB28vKYwl389TRKKUs69BO0mAGACw2i2MFVyP4rcL9btPuk7wDZUTQSZFfLioRwA==
+61,rankings.economy.ac,B2B Directories & Reviews,3,3,3,1,0,0,0,3,Commercial Due Diligence; OSINT & Investigations,https://rankings.economy.ac/advisory/news/2026/04/202604288581
+62,curiodigital.io,Consultancy & Vendor Sites,2,8,1,2,1,0,0,1,B2B SEO & AI Search,https://www.curiodigital.io/blog/best-geo-agencies
+63,atlantsecurity.com,Consultancy & Vendor Sites,2,5,2,2,1,1,0,0,Cybersecurity & Pen Testing,https://atlantsecurity.com/blog/cybersecurity-consultancy
+64,boldare.com,Consultancy & Vendor Sites,2,5,2,2,0,1,0,1,Software & AI Development,https://www.boldare.com/blog/top-custom-software-development-companies-europe-2026/
+65,dataforest.ai,Consultancy & Vendor Sites,2,5,1,2,0,1,0,1,Data Engineering,https://dataforest.ai/blog/top-25-cloud-data-engineering-companies
+66,ommax.com,Consultancy & Vendor Sites,2,5,1,2,0,0,1,1,Commercial Due Diligence,https://www.ommax.com/en_en/services/transaction-advisory/digital-due-diligence
+67,xql.group,Consultancy & Vendor Sites,2,5,1,2,1,0,0,1,B2B SEO & AI Search,https://xql.group/blog/10-best-b2b-seo-agencies-for-tech-saas-companies
+68,listalpha.com,Consultancy & Vendor Sites,2,4,1,2,0,1,0,1,Commercial Due Diligence,https://www.listalpha.com/post/top-commercial-due-diligence-cdd-advisers-for-private-equity-emea-2024
+69,wifitalents.com,Consultancy & Vendor Sites,2,4,2,2,0,1,0,1,Competitive Intelligence; OSINT & Investigations,https://wifitalents.com/best/competitive-intelligence-consulting-services/
+70,aggeewrites.com,Consultancy & Vendor Sites,2,3,1,2,1,0,0,1,B2B SEO & AI Search,https://aggeewrites.com/roundups/best-b2b-seo-consultants/
+71,aiservicescompanies.com,Consultancy & Vendor Sites,2,3,2,2,0,0,1,1,Software & AI Development; Data Engineering,https://aiservicescompanies.com/categories/boutique-data-science-consultancies/
+72,bdemerson.com,Consultancy & Vendor Sites,2,3,1,2,0,1,0,1,Cybersecurity & Pen Testing,https://www.bdemerson.com/article/best-technical-due-diligence-firms
+73,blackthorn-vision.com,Consultancy & Vendor Sites,2,3,1,2,0,1,1,0,Software & AI Development,https://blackthorn-vision.com/blog/top-10-machine-learning-consulting-companies/
+74,convert.com,Consultancy & Vendor Sites,2,3,2,2,1,0,1,0,CRO,https://www.convert.com/blog/optimization/top-experimentation-agencies-part-1/?utm_source=openai
+75,crayon.co,Consultancy & Vendor Sites,2,3,2,2,1,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-1erIY9p5o5StxE6sNB7wwywwQbXQFaD6LOm4S33U5ZlvoBED2ECZVE8Yq9xpQ7DTjMrVS49llZz14xxmlVBpeAsWQ5qRC65BWaGB9iIMmLQclqEXnx5bnbw3lNfP
+76,dataengineeringcompanies.com,Consultancy & Vendor Sites,2,3,2,2,0,0,1,1,Data Engineering,https://dataengineeringcompanies.com/aws-data-engineering/
+77,expertinsights.com,Consultancy & Vendor Sites,2,3,1,2,0,1,0,1,OSINT & Investigations,https://expertinsights.com/compliance/the-top-brand-protection-solutions
+78,eyefulmedia.com,Editorial & Trade Media,2,3,1,2,1,0,1,0,Commercial Due Diligence,https://www.eyefulmedia.com/digital-due-diligence?utm_source=openai
+79,indatalabs.com,Consultancy & Vendor Sites,2,3,2,2,0,1,1,0,Data Engineering; Software & AI Development,https://indatalabs.com/blog/best-data-science-consulting-firms
+80,infomineo.com,Consultancy & Vendor Sites,2,3,2,2,0,1,0,1,Competitive Intelligence,https://infomineo.com/services/business-research/market-intelligence/competitive-intelligence-consulting-what-it-delivers-and-when-to-hire-it/
+81,loudface.co,Consultancy & Vendor Sites,2,3,1,2,0,1,0,1,B2B SEO & AI Search,https://www.loudface.co/
+82,masters-of-search.com,Consultancy & Vendor Sites,2,3,1,2,1,0,1,0,B2B SEO & AI Search,https://www.masters-of-search.com/shortlist/best-seo-and-ai-search-agencies-in-europe?utm_source=openai
+83,seohermit.com,Consultancy & Vendor Sites,2,3,1,2,0,1,0,1,Commercial Due Diligence,https://www.seohermit.com/services/seo-due-diligence/
+84,solulab.com,Consultancy & Vendor Sites,2,3,2,2,0,1,0,1,Software & AI Development,https://www.solulab.com/top-legacy-system-modernization-companies/
+85,speero.com,Consultancy & Vendor Sites,2,3,1,2,1,1,0,0,CRO,https://speero.com/
+86,theanovagroup.com,Consultancy & Vendor Sites,2,3,1,2,1,0,1,0,Competitive Intelligence,https://www.theanovagroup.com/industries/who-we-help/research-ci/?utm_source=openai
+87,6smarketers.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,B2B SEO & AI Search,https://6smarketers.com/best-enterprise-seo-agencies/
+88,articuler.ai,Consultancy & Vendor Sites,2,2,2,2,1,0,0,1,Commercial Due Diligence,https://www.articuler.ai/resources/guides/private-equity-consulting-firms/
+89,ayautomate.com,Consultancy & Vendor Sites,2,2,2,2,0,1,1,0,Software & AI Development,https://www.ayautomate.com/blog/best-machine-learning-development-companies
+90,bitsight.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,OSINT & Investigations,https://www.bitsight.com/guides/best-brand-protection-impersonation-monitoring-platforms
+91,cogney.com,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,Commercial Due Diligence,https://www.cogney.com/what-we-do/due-diligence
+92,consultancy.eu,B2B Directories & Reviews,2,2,2,2,0,0,1,1,Commercial Due Diligence; Cybersecurity & Pen Testing,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjjo722lwyRSmG2C2qCeLvE1o4dgl-GGkikVpKJNd-5-9sbApYBnC3Rl85tX4yibJSPXFPdsssGR1gcYq641bpoyEL8c3OjitLP39uMJMkHLwaP5HID1N1FSx01xYxyUZuPmfwpdXOuf7w3Pb-uotzGFw0vLP-hkWzJJ60Ap_e6kLiO8UabhzSGo83jmTNMeIJ51xmxQeGMO-r8crUhkletQTJ7w==
+93,cyberadvisors.com,Consultancy & Vendor Sites,2,2,1,2,1,1,0,0,Cybersecurity & Pen Testing,https://cyberadvisors.com/application-security?utm_source=openai
+94,cygnet.one,Consultancy & Vendor Sites,2,2,2,2,0,1,0,1,Data Engineering,https://www.cygnet.one/feeds/blog/ai-data-analytics-consulting-mid-market
+95,data-sleek.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,Data Engineering,https://data-sleek.com/data-warehouse-consulting-services/
+96,dataconsultingfirms.com,B2B Directories & Reviews,2,2,2,2,1,0,1,0,Data Engineering,https://dataconsultingfirms.com/platform-modernization?utm_source=openai
+97,devoxsoftware.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,Software & AI Development,https://devoxsoftware.com/blog/top-generative-ai-and-llm-integration-companies-in-2026/
+98,digitalagencynetwork.com,B2B Directories & Reviews,2,2,2,2,0,1,1,0,Software & AI Development; CRO,https://digitalagencynetwork.com/agencies/europe/software-development/
+99,dreamix.eu,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,Software & AI Development,https://dreamix.eu/insights/enterprise-application-development-companies/
+100,elevatedsignal.com,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,Competitive Intelligence,https://elevatedsignal.com/insights/competitive-intelligence-service/
+101,growleads.io,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,B2B SEO & AI Search,https://growleads.io/blog/best-geo-agencies-for-b2b/
+102,inbeat.agency,Consultancy & Vendor Sites,2,2,2,2,0,1,0,1,CRO,https://inbeat.agency/blog/top-cro-agencies-for-ecommerce
+103,keyholesoftware.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,Software & AI Development,https://keyholesoftware.com/top-legacy-software-modernization-companies/
+104,kreller.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,OSINT & Investigations,https://www.kreller.com/enhanced-due-diligence
+105,mida.so,Consultancy & Vendor Sites,2,2,2,2,0,1,0,1,CRO,https://www.mida.so/cro-agency/country/united-states
+106,netcraft.com,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,OSINT & Investigations,https://www.netcraft.com/blog/best-digital-risk-protection-providers
+107,omnius.so,Consultancy & Vendor Sites,2,2,2,2,0,1,0,1,B2B SEO & AI Search,https://www.omnius.so/blog/best-international-seo-agencies
+108,pangea.ai,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,Software & AI Development,https://pangea.ai/resources/best-ai-consulting-firms
+109,platypusseo.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,B2B SEO & AI Search,https://platypusseo.com/blog/best-european-seo-agencies/
+110,pmdigitaldesign.com,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,CRO,https://www.pmdigitaldesign.com/blogs/cro-profits/best-cro-agencies-usa
+111,rankwriters.com,Consultancy & Vendor Sites,2,2,1,2,0,0,1,1,Commercial Due Diligence,https://rankwriters.com/services/ma/
+112,rocktherankings.com,B2B Directories & Reviews,2,2,2,2,0,1,0,1,B2B SEO & AI Search,https://www.rocktherankings.com/agencies/best-technical-seo
+113,s-rminform.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,OSINT & Investigations,https://www.s-rminform.com/due-diligence
+114,searchbloom.com,Consultancy & Vendor Sites,2,2,1,2,1,0,0,1,CRO,https://www.searchbloom.com/strategy/best-cro-agencies/
+115,singlegrain.com,Editorial & Trade Media,2,2,2,2,0,1,0,1,CRO,https://www.singlegrain.com/cro/10-expert-seo-agencies-offering-cro-integration-services-in-2025/
+116,spicymargarita.co,Consultancy & Vendor Sites,2,2,2,2,0,0,1,1,B2B SEO & AI Search,https://www.spicymargarita.co/blog/best-b2b-saas-seo-agencies
+117,techmagic.co,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,Cybersecurity & Pen Testing,https://www.techmagic.co/blog/top-penetration-testing-companies
+118,thirdside.com,Consultancy & Vendor Sites,2,2,1,2,1,0,1,0,Competitive Intelligence,https://thirdside.com/?utm_source=openai
+119,thriveagency.com,Consultancy & Vendor Sites,2,2,1,2,0,1,0,1,CRO,https://thriveagency.com/news/top-cro-companies/
+120,webfx.com,Editorial & Trade Media,2,2,1,2,1,0,1,0,Commercial Due Diligence,https://www.webfx.com/digital-marketing/services/digital-due-diligence/?utm_source=openai
+121,yesoptimist.com,Consultancy & Vendor Sites,2,2,2,2,0,1,0,1,B2B SEO & AI Search,https://www.yesoptimist.com/best-b2b-seo-agencies/
+122,oth-agency.com,Consultancy & Vendor Sites,2,8,2,1,2,0,0,0,B2B SEO & AI Search,https://oth-agency.com/blog/best-b2b-seo-agencies/?utm_source=openai
+123,best-data-engineering-consulting-firms.com,B2B Directories & Reviews,2,7,2,1,0,2,0,0,Data Engineering,https://best-data-engineering-consulting-firms.com/
+124,nathanojaokomo.com,Consultancy & Vendor Sites,2,6,2,1,0,2,0,0,B2B SEO & AI Search,https://nathanojaokomo.com/blog/best-enterprise-seo-agencies
+125,userintuition.ai,Consultancy & Vendor Sites,2,5,2,1,0,2,0,0,Competitive Intelligence,https://www.userintuition.ai/posts/win-loss-analysis-cost/
+126,uvik.net,Consultancy & Vendor Sites,2,4,2,1,0,0,0,2,Data Engineering; Software & AI Development,https://uvik.net/blog/data-analytics-companies-usa/
+127,thegnar.com,Consultancy & Vendor Sites,2,3,2,1,2,0,0,0,Software & AI Development,https://www.thegnar.com/blog/best-boutique-ai-consulting-firms?utm_source=openai
+128,aidevshops.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Data Engineering; Software & AI Development,https://aidevshops.com/by/specialty/data-engineering/
+129,algoscale.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Data Engineering,https://algoscale.com/data-warehouse-consulting-services/
+130,blog.cyberharpoon.com,Editorial & Trade Media,2,2,2,1,0,0,0,2,OSINT & Investigations,https://blog.cyberharpoon.com/best-osint-investigation-firms-for-corporate-due-diligence-2026-guide
+131,brainpool.ai,Consultancy & Vendor Sites,2,2,2,1,0,0,2,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuXwRsGppErzGFcQgz75zcatopxK7_kmk9ghwH_3rv-19YdQ10CVfrggbxe-mbL01WuNvX9wuTrB7Ya6zkZq8AUOIlfq8hDDJIpCHMb0EZEzFEFHACAjdFc7xz-s7pN3RKDlA=
+132,cleverfirms.com,B2B Directories & Reviews,2,2,2,1,0,0,0,2,Competitive Intelligence,https://cleverfirms.com/competitive-intelligence-firms/
+133,controlrisks.com,Consultancy & Vendor Sites,2,2,2,1,2,0,0,0,OSINT & Investigations,https://www.controlrisks.com/our-services/compliance-investigations-ediscovery/investigation-services/corporation-investigations?utm_source=openai
+134,conversion.com,Consultancy & Vendor Sites,2,2,2,1,2,0,0,0,CRO,https://www.conversion.com/?utm_source=openai
+135,dextralabs.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Commercial Due Diligence; Software & AI Development,https://dextralabs.com/blog/top-tech-due-diligence-agencies/
+136,distillery.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Data Engineering; Software & AI Development,https://distillery.com/our-services/data-engineering-data-science/
+137,echeloncyber.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Cybersecurity & Pen Testing,https://echeloncyber.com/2026-guide-best-penetration-testing-companies-in-us
+138,embarque.io,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,B2B SEO & AI Search; CRO,https://www.embarque.io/post/best-b2b-saas-seo-agencies
+139,findseoagencies.com,B2B Directories & Reviews,2,2,2,1,0,0,0,2,B2B SEO & AI Search,https://findseoagencies.com/
+140,flyingcatmarketing.com,Consultancy & Vendor Sites,2,2,2,1,0,0,2,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4bX-b7toWydK_NFyH_P9nXGn472fMw4-M3CAWcVBbjWl1_za8SJ9d8S1_pjmUeLg5R-J93Ne0EPDaAnLjbp4_8IKfIljcfx_QefGzibeFxZMli_hHyBadVPOEp7HaXe3mcT87oQ==
+141,freeformagency.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,OSINT & Investigations,https://www.freeformagency.com/post/7-top-intelligence-consulting-firms-to-watch-in-2025
+142,gbhackers.com,Consultancy & Vendor Sites,2,2,2,1,0,2,0,0,OSINT & Investigations; Cybersecurity & Pen Testing,https://gbhackers.com/best-cyber-threat-intelligence-companies/
+143,gilzor.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,CRO; Software & AI Development,https://www.gilzor.com/insights/ab-testing-companies-usa
+144,grouglobal.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Competitive Intelligence,https://grouglobal.com/blog/b-2-b-market-research-companies
+145,softaims.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,Data Engineering; Software & AI Development,https://softaims.com/blog/best-data-science-development-companies-usa
+146,sunbytes.io,Consultancy & Vendor Sites,2,2,2,1,0,2,0,0,Software & AI Development; Cybersecurity & Pen Testing,https://sunbytes.io/blog/dedicated-resources/top-dedicated-software-development-team-providers/
+147,toptal.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,CRO; Cybersecurity & Pen Testing,https://www.toptal.com/marketing/conversion-rate-optimization
+148,tripledart.com,Consultancy & Vendor Sites,2,2,2,1,0,0,0,2,B2B SEO & AI Search,https://www.tripledart.com/blog/b2b-seo-agencies
+149,ctacquisitions.com,Consultancy & Vendor Sites,1,5,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://ctacquisitions.com/best-cybersecurity-due-diligence-firms-for-ma/
+150,invadel.com,Consultancy & Vendor Sites,1,5,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://invadel.com/blog/red-team-companies/?utm_source=openai
+151,liftarchive.com,Consultancy & Vendor Sites,1,5,1,1,1,0,0,0,CRO,https://liftarchive.com/agencies/united-states/?utm_source=openai
+152,non.agency,Consultancy & Vendor Sites,1,5,1,1,1,0,0,0,B2B SEO & AI Search,https://non.agency/en/blog/best-11-international-seo-specialists/?utm_source=openai
+153,agent.nexus,Consultancy & Vendor Sites,1,4,1,1,0,1,0,0,Software & AI Development,https://agent.nexus/blog/top-10-european-ai-consultancies
+154,infinitelambda.com,Consultancy & Vendor Sites,1,4,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ6vws4aUhsroroH333o6LFsv6El3yKr9Mjs_xNxcpBJoeIOoRhptpqTufp6UyhOwJaco4-nf7k2cqbb3vzkSkxLNMNzTzTXTUCaxCZgkTH6Zu8aoFrY01S_cN58-iaMKXB7GBuuDO91A=
+155,n-ix.com,Consultancy & Vendor Sites,1,4,1,1,0,1,0,0,Software & AI Development,https://www.n-ix.com/legacy-software-modernization-companies/
+156,osintbench.com,Consultancy & Vendor Sites,1,4,1,1,0,1,0,0,OSINT & Investigations,https://osintbench.com/guides/osint-companies/
+157,smarte.pro,Consultancy & Vendor Sites,1,4,1,1,0,1,0,0,Competitive Intelligence,https://www.smarte.pro/blog/market-intelligence-tools
+158,733park.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Commercial Due Diligence,https://www.733park.com/top-saas-ma-advisory-firms-2026/
+159,advancinganalytics.co.uk,Consultancy & Vendor Sites,1,3,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDAjbOZZM_5VauOn05rukRdi0nghGbvzwFP25wBpHjo54E_54fXOxxkyyC_DXdplY62nxhdqfCJdkqOGXVLot503mOh2DHK7RHyJcz-zCe6_sFHvjwjdVxoTw=
+160,blog.securelayer7.net,Editorial & Trade Media,1,3,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://blog.securelayer7.net/red-team-assessment-providers/
+161,brightdefense.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://www.brightdefense.com/resources/top-penetration-testing-companies/
+162,community.ionanalytics.com,Consultancy & Vendor Sites,1,3,1,1,0,0,0,1,Commercial Due Diligence,https://community.ionanalytics.com/british-private-equity-awards-voting-2022/commercial-due-diligence-provider-of-the-year
+163,getdbt.com,Consultancy & Vendor Sites,1,3,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf00RdkrBZGkU4bL48reZ3vPBJlRoNh1TAfWdk0qAgKe2TWhSGkxF5BnYfjJCKjj1R7S5iwAAzVElOoi9fNPjFDW4cf36_rrjc7T_OMLf67sEavmgxRWhbp-LWsOFERhvg1xM6frOlqg==
+164,ossisto.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Competitive Intelligence,https://ossisto.com/blog/competitive-intelligence-services/
+165,pentest.fyi,Consultancy & Vendor Sites,1,3,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://pentest.fyi/services/penetration-testing/1/
+166,pitchwall.co,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Data Engineering,https://pitchwall.co/blog/best-data-engineering-companies
+167,preplounge.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Commercial Due Diligence,https://www.preplounge.com/en/blog/consulting/firms/uk
+168,sovyn.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,B2B SEO & AI Search,https://www.sovyn.com/blog/technical-seo
+169,talentmsh.com,Consultancy & Vendor Sites,1,3,1,1,0,1,0,0,Data Engineering,https://www.talentmsh.com/insights/best-data-engineering-consulting-companies
+170,20northmarketing.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,B2B SEO & AI Search,https://www.20northmarketing.com/case-studies/decusoft?utm_source=openai
+171,advertiserreview.com,Editorial & Trade Media,1,2,1,1,0,1,0,0,CRO,https://advertiserreview.com/services/best-conversion-rate-optimization-services/
+172,agilityportal.io,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,B2B SEO & AI Search,https://agilityportal.io/blog/best-seo-agencies-for-startups-europe
+173,authoritysolutions.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Commercial Due Diligence,https://www.authoritysolutions.com/industries/mergers-and-acquisitions/
+174,azilen.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Software & AI Development,https://www.azilen.com/learning/top-ai-consulting-companies/
+175,basedash.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Data Engineering,https://www.basedash.com/blog/data-analyst-vs-data-scientist-vs-data-engineer-which-roles-you-need
+176,bestcroagencies.com,B2B Directories & Reviews,1,2,1,1,1,0,0,0,CRO,https://bestcroagencies.com/?utm_source=openai
+177,buzzmatic.net,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Commercial Due Diligence,https://buzzmatic.net/en/services/more/due-diligence/
+178,caliberfocus.com,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Data Engineering,https://caliberfocus.com/data-analytics-service-providers
+179,complexdiscovery.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,OSINT & Investigations,https://complexdiscovery.com/wp-content/uploads/2020/07/Chambers-Litigation-Support-2020-Guide.pdf?utm_source=openai#page=53
+180,cyberpress.org,Editorial & Trade Media,1,2,1,1,0,1,0,0,OSINT & Investigations,https://cyberpress.org/best-cyber-threat-intelligence-companies/
+181,cybersecuritytechcompanies.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,OSINT & Investigations,https://cybersecuritytechcompanies.com/threat-intelligence
+182,cyble.substack.com,Community & UGC,1,2,1,1,0,1,0,0,OSINT & Investigations,https://cyble.substack.com/p/10-best-brand-protection-solutions
+183,databricks.com,Consultancy & Vendor Sites,1,2,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJl8s7OTvUZvFzecQJEJVx5RGEFMYym5CFLZOF4yDCsYNlf1WNNvLZOtHjOjmPn7Q65xOgWuwKfHEdY4oarGk-1DrxHS33GQZEjFYH5hrYtlL3cNN7m9-U6WHcUkdvcsksqmo=
+184,datarooms.org.uk,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Commercial Due Diligence,https://datarooms.org.uk/mergers-acquisitions/top-ma-advisory-firms-uk/
+185,dealroom.net,Editorial & Trade Media,1,2,1,1,0,1,0,0,Commercial Due Diligence,https://dealroom.net/blog/financial-due-diligence-firms-for-m-a
+186,definite.app,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Data Engineering,https://www.definite.app/blog/your-first-data-hire
+187,delaney.group,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,OSINT & Investigations,https://delaney.group/due-diligence
+188,excello.co.uk,Consultancy & Vendor Sites,1,2,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeEt8B4PPzuf0BWyMmYjkoILJX_5kpLGaeL_g50zk83yjqHYiAm5HfVxfuY7YDJU3a75fzqCBfWE9ynf7my_9tQ-IVCZrdzoSDqWWf8bMGFJrKnuFPzZpE1tsCfPWG-AFiYEX0nNPbszinZjgXxym3mWL_uaNgAj9MMjyJnzUJtgzRwmJnMNvybcuuPQ==
+189,flares.tech,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Competitive Intelligence,https://www.flares.tech/for
+190,gogochimp.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,CRO,https://www.gogochimp.com/blog/best-ab-testing-tools-2026
+191,greenbergintel.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,OSINT & Investigations,https://www.greenbergintel.com/?utm_source=openai
+192,gryphon-strategies.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,OSINT & Investigations,https://gryphon-strategies.com/news-events/gryphon-strategies-expands-investment-intelligence-practice-with-addition-of-bia-team/?utm_source=openai
+193,identintel.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,OSINT & Investigations,https://www.identintel.com/state-of-osint/
+194,imergeadvisors.com,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Commercial Due Diligence,https://imergeadvisors.com/dealmaker-insights/who-are-the-best-ma-advisors-for-tech-companies
+195,insights.woozleresearch.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,Commercial Due Diligence,https://insights.woozleresearch.com/blog/commercial-due-diligence-primary-research-for-private-equity-a-2026-practitioners-guide/?utm_source=openai
+196,instaquoteapp.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,B2B SEO & AI Search,https://instaquoteapp.com/top-15-best-european-seo-agencies/
+197,intellectsoft.net,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Software & AI Development,https://www.intellectsoft.net/blog/legacy-software-modernization-companies/
+198,invespcro.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,CRO,https://www.invespcro.com/cro/agencies/?p=2184&utm_source=openai
+199,l40.com,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Commercial Due Diligence,https://www.l40.com/insights/best-saas-m-a-advisory-firms
+200,lazarusalliance.com,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://lazarusalliance.com/it-pre-acquisition-assessment-services/
+201,lazige.agency,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,CRO,https://lazige.agency/conversion-rate-optimization-consultant
+202,marketplace.crest.org,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://marketplace.crest.org/supplier/cyberlab-incorporating-cyberlab-consulting-armadillo-sec-chess-cyber-security/?utm_source=openai
+203,nextgencodingcompany.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Data Engineering,https://www.nextgencodingcompany.com/insights/data-engineer-vs-consultant
+204,nttdata.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,Software & AI Development,https://www.nttdata.com/global/en/-/media/nttdataglobal/1_files/media/press-release/2025/me_pr_feb_13_01.pdf?rev=4f3c56908a014c0b9b41e5d9fe0b9bfc&utm_source=openai#page=32
+205,numlytics.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Data Engineering,https://numlytics.com/blog/top-data-analytics-consulting-companies/
+206,osintverify.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,OSINT & Investigations,https://www.osintverify.com/
+207,personizely.net,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,CRO,https://www.personizely.net/blog/conversion-rate-optimization-experts
+208,phixos.co.uk,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,Software & AI Development,https://phixos.co.uk/?utm_source=openai
+209,smash.vc,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Commercial Due Diligence,https://smash.vc/due-diligence-services/
+210,softwaresecured.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.softwaresecured.com/post/top-10-fintech-penetration-testing-provider?utm_source=openai
+211,takeoffnyc.com,Consultancy & Vendor Sites,1,2,1,1,1,0,0,0,B2B SEO & AI Search,https://www.takeoffnyc.com/b2b-seo-case-study?utm_source=openai
+212,tannersecurity.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://tannersecurity.com/services/web-application-pen-test/
+213,thinkpeak.ai,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Software & AI Development,https://thinkpeak.ai/done-for-you-ai-automation/
+214,ukrmedia.news,Editorial & Trade Media,1,2,1,1,0,1,0,0,OSINT & Investigations,https://ukrmedia.news/en/partners/top-7-osint-service-providers-for-the-defense-sector/
+215,v9digital.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,CRO,https://www.v9digital.com/insights/top-10-cro-agencies-whos-leading-the-conversion-game/
+216,webacquisition.com,Consultancy & Vendor Sites,1,2,1,1,0,0,0,1,Commercial Due Diligence,https://webacquisition.com/due-diligence/digital-marketing/
+217,xylitytech.com,Consultancy & Vendor Sites,1,2,1,1,0,1,0,0,Data Engineering,https://xylitytech.com/data-analytics/top-data-analytics-consulting-firms-midmarket/
+218,13security.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://13security.com/web-and-api-penetration-testing/?utm_source=openai
+219,247cyberlabs.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://247cyberlabs.com/services/web-application-api-testing/
+220,3l337consulting.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://3l337consulting.com/web-application-api-penetration-testing/?utm_source=openai
+221,9312872.fs1.hubspotusercontent-na1.net,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://9312872.fs1.hubspotusercontent-na1.net/hubfs/9312872/The-Forrester-Wave-Market-And-Competitive-Intelligence-Platforms-Q4-2024%20%281%29.pdf?utm_source=openai#page=9
+222,a2zdevcenter.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://a2zdevcenter.com/top-ai-ml-development-companies-usa-2026/
+223,ac-landing-pages-user-uploads-production.s3.amazonaws.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://ac-landing-pages-user-uploads-production.s3.amazonaws.com/0000066276/fd7e9098-5000-4d0e-903f-dddf39a7c61e.pdf?utm_source=openai#page=3
+224,accedia.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://accedia.com/insights/blog/top-10-custom-software-development-companies-in-europe
+225,acceleroi.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTYPREABj9VOn-A6boDnDGN159pb4sQiUWcRSOPPW_0-05uS5fX1FzU3849na1DtWaiFZsEC93Ue-ub22I_sXxp7Iob1QiyqPkYLrVsCqdPEL-sISZ3t2TVHSVwdTRBcYOJLTp5kQ=
+226,accenture.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/Everest-Group-AI-and-Generative-AI-Services-PEAK-Matrix-Assessment-2025-Focus-on-Accenture.pdf?utm_source=openai#page=2
+227,aceperformancemarketing.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://www.aceperformancemarketing.com/blog/best-ab-testing-experimentation-firms/
+228,addepto.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://addepto.com/blog/top-ai-service-partners-for-enterprise-transformation-a-practical-buying-guide/
+229,addwebsolution.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://www.addwebsolution.com/our-capabilities/conversion-rate-optimization-services?utm_source=openai
+230,adventcybersecurity.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.adventcybersecurity.com/services/penetration-testing?utm_source=openai
+231,advertiserreview.us,Editorial & Trade Media,1,1,1,1,1,0,0,0,CRO,https://www.advertiserreview.us/services/best-conversion-rate-optimization-services/?utm_source=openai
+232,advisoryranking.com,B2B Directories & Reviews,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://advisoryranking.com/news/2026/04/202604288581
+233,agencies.semrush.com,Editorial & Trade Media,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://agencies.semrush.com/list/seo/business-professional-services/
+234,aiagencies.eu,B2B Directories & Reviews,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGezX1g4p1wV5r5ytPnfFRXRODiNSX6dTuzr1rBVmiwyuMv_1AiSJSKEmwJmD2GimRsjXjlpo-J66lMoEF6Ub7fZtZ1m_ndkql-5uNP2Odhg8vS8RId7stWi8l-GSul
+235,aideploymentfirms.com,B2B Directories & Reviews,1,1,1,1,1,0,0,0,Data Engineering,https://aideploymentfirms.com/sector/data-and-ai-engineering?utm_source=openai
+236,aiimplementationcompanies.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://aiimplementationcompanies.com/by/specialty/machine-learning-consulting/
+237,airiodion.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.airiodion.com/top-cybersecurity-and-risk-consulting-firms/
+238,airops.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.airops.com/blog/best-geo-agencies
+239,ak-datageek.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://ak-datageek.com/?utm_source=openai
+240,akamai.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.akamai.com/site/en/documents/brief/2026/akamai-brand-guardian.pdf?utm_source=openai#page=2
+241,akveo.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.akveo.com/blog/data-analytics-companies
+242,aleaitsolutions.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.aleaitsolutions.com/top-ai-development-companies-in-usa/
+243,aliasintelligence.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://aliasintelligence.com/corporates/?utm_source=openai
+244,amcham.hr,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDRAGI_CT4ippggHZ-gea5ja55tz6dgow4jDos0kL370b0Y-tGHsvAw-W1yoIysqZ9fWmfN6i457Z0M1-HDwPj7HXAABY5SXp9yXEVou46HHSyNOHS9l7AeLgyn1arHs4=
+245,amon-din.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://amon-din.com/?utm_source=openai
+246,analyticodigital.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,CRO,https://www.analyticodigital.com/optimize/conversion-rate-optimization-cro
+247,ankura.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://ankura.com/services/competitive-intelligence?utm_source=openai
+248,antenor.ai,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://antenor.ai/blog/top-ai-consulting-firms-operations-2026/?utm_source=openai
+249,aon.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://www.aon.com/m-and-a-transaction/duediligence/cyber
+250,apnews.com,Editorial & Trade Media,1,1,1,1,1,0,0,0,OSINT & Investigations,https://apnews.com/article/10196c0bb3e901de0505115996d710e1?utm_source=openai
+251,apploretechnologies.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://apploretechnologies.com/insights/best-boutique-ai-consulting-firms-2026
+252,archehq.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://archehq.com/?utm_source=openai
+253,argano.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://argano.com/insights/articles/the-14-best-agentic-ai-consulting-firms-for-2026.html
+254,arvecs.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://www.arvecs.com/api-penetration-testing
+255,ashbyhq.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_864aP5p6ONE5Bmc_7v8_g6YKXEEJUUJf6ZhC8OEC_enL7z8pOV3-CtI6b4YDFtYZVfkyRmwvQvW7FU6Wma3WQkSg_bsEIHYitBD--iE7l1Td2A90PQJWUqLtyj8r9btW64LdZ9acmoYy8GzffVqbyeyhY5MFQLzVPYcTclDFwAYijBQ=
+256,assets.applytosupply.digitalmarketplace.service.gov.uk,Reference & Official,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/718617/563343092142774-sfia-rate-card-2024-05-02-0838.pdf?utm_source=openai#page=9
+257,assets.kpmg.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/07/kpmg-hfs-horizons-data-modernization-services.pdf?utm_source=openai#page=35
+258,assist-software.net,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://assist-software.net/news/top-ai-development-companies-regulated-industries-europe-2026
+259,atlasmktg.us,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,CRO,https://www.atlasmktg.us/blog/top-cro-agencies-ecommerce
+260,avenga.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.avenga.com/magazine/due-diligence-providers/
+261,aws.amazon.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://aws.amazon.com/partners/work-with-partners/?nc2=h_ql_pa_wwap_cp&utm_source=openai
+262,ayrank.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.ayrank.com/blog/best-b2b-seo-agencies-2026
+263,azets.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.azets.com/en-uk/services/corporate-finance
+264,azumo.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://azumo.com/guides/top-ai-development-companies
+265,b2bseo.io,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://b2bseo.io/case-studies/?utm_source=openai
+266,bakertilly.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://www.bakertilly.com/services/commercial-due-diligence
+267,barnwelladvisory.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://barnwelladvisory.com/insight-operational-due-diligence
+268,bayleafdigital.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErMgujiIgsVdPxpoU-tRqrc393xMd5lA8ex2lvQ6x05gmKGdtA_MZT7MIuUUAbaD8f1sNewDKjH3dVcGo1LCavEv_4eBhxz44Zd-XJTFQRIJ2U34n8_Ry0m5yaf5A4oUXYxrDCAfB5q7g5an52qye2cDCPAcHIm0U=
+269,beaglesecurity.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://beaglesecurity.com/blog/article/top-penetration-testing-companies.html
+270,bellandholmes.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.bellandholmes.com/blog/commercial-due-diligence-mid-2026
+271,bertrandt.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.bertrandt.com/en/software-engineering?utm_source=openai
+272,best-data-pipeline-engineering-companies.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://best-data-pipeline-engineering-companies.com/
+273,best-data-warehouse-consulting-companies.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://best-data-warehouse-consulting-companies.com/?utm_source=openai
+274,best-python-data-engineering-companies.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://best-python-data-engineering-companies.com/
+275,bestagencycompare.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://bestagencycompare.com/uk/best/technical-seo-agencies?utm_source=openai
+276,bestaitransformationconsultants.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH66htd_6GU0isjxvkVtbqUEUiCajMEmzqzi0VxJjEjFJTOosn7uRJDQhGSyI6vMhw8McNn9CCRWsN-7C4VWXSzHignQUFvAgnuTbrr-ZwD5eiehiBFvOUqLXJ6-SSvYgxknRw3wQvstk3BQsi6NizUXc1WS50Vo5VnSsfn1P7dUm7rhn0ymSJcbAE7
+277,betterworldtechnology.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.betterworldtechnology.com/enterprise-services/data-modernization/
+278,bigdataboutique.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxcr-B2BOnIJb4Trhmmzik_US7usVnR1uIxR2tVgB22xbp_gerjCZcQzt2ItBfx_5JHLjNSfX2ugZdZ2cIFtR_5cUeRz-NOu509Dr8h893INC3qpSZoRhfzRZyse_pXAYcfoktQqkOUa3PUEzPK5jVtF6IPP4=
+279,bizzmarkblog.com,Editorial & Trade Media,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://bizzmarkblog.com/the-15-best-seo-agencies-in-europe/
+280,blackfootuk.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://blackfootuk.com/services/penetration-testing/web-application-api
+281,bluelinks.agency,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.bluelinks.agency/seo/listicles/seo-agencies-for-fintech-companies/
+282,boomn.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxYOoM-lSohcDHHC3lErjMnfS8rDHQE-0hgcmzEtj8x4p9o0guW4SC3ZnS75j4ykLERF9vze-5UieXvPvoAyuoxbrwx-fHkXbjFVs7ebXg1hdOFt4sCfgzPp31xU4t1qN_7z-I-T52Cj_JoymWD5GziM6q6LQG5sDEgmSblhABdfPJlFUPYWtikV0KRRk1sALdCNDVrJ3n
+283,brainlabsdigital.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoRMezEH_Px8exNlA5PaoxySK0J9taVoZDkiznHH_1DjsPa08i0Ws_v37y7TqJpf5jJlmDy4V1HLkB7_nLf_e7it2RKrNrRiHaQJBC-8dZ2rq9Zc6TeFMYOnNOw56bDFJD0GP3kunexfC5roQSU7VAFmTqHw==
+284,brainville.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq3gFRXmyRXcJ6q3t7UDg_gNASb0_CVcu77J2wX47Zj1cGRd6Xn_6LYgq-648Q-BLoa5YgdwZBvM08KHOcjRphu9f2Ghumgp6WLBccBUQsdlv1Nxw1UXkAhSRyt68X2jn1CJM=
+285,bridgeplacecyber.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.bridgeplacecyber.com/?utm_source=openai
+286,brillmark.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://www.brillmark.com/ab-test-development/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai
+287,brocoders.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://brocoders.com/blog/legacy-application-modernization-companies/
+288,bryantidea.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://bryantidea.com/?utm_source=openai
+289,buzzmatic.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe_6u3qWqSVvBK8sL-ZjeQenQZdc1OTSUh7iiVmEPrmes--ODqUX08TW1xelVuux6ouJqDbDelDt2eQiZ18OlwzFXl1ue210UQX0rCfd-uMJjUdR-i34hsP2ocDVxAz8N4xhxLfF96wT_DfqMY
+290,c4solutionsllc.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET1O1Tmj6tYFYYN2UUCLEPo9dez3Rdzn7UaGhv0ev0gBx7Hrz3-nfEy_m-4Lgm0jPVTfAYDMrS3ozcbyiGmQAREdh50q9ib8D6jvht4C8LdHUk5QRiZUZjedbUbQ_4gjccdSE=
+291,careers.cam.ac.uk,Reference & Official,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.careers.cam.ac.uk/files/directory_of_consultancies_2024_-_2025.pdf
+292,cbh.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.cbh.com/services/transactions/it-due-diligence/
+293,centurica.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Commercial Due Diligence,https://centurica.com/wp-content/uploads/2022/12/Centurica-Market-Watch-Report-COVER-1.pdf?utm_source=openai#page=4
+294,ch-acc.bdo.global,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.ch-acc.bdo.global/en-gb/services/advisory/forensic-services/investigative-due-diligence?utm_source=openai
+295,clarity.fm,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://clarity.fm/topics/competitive-intelligence-10535
+296,clearsighted.io,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://www.clearsighted.io/best-win-loss-providers-in-2026/?utm_source=openai
+297,clickup.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://clickup.com/blog/best-cro-agencies/
+298,cloudmotiv.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXxLm-QrcNle6t4dHGG737MfSqQl806ESaFHUCRA36jIlTx5cOjtRJvMXQVwEvGgZ95SVE0gSD4vDNLFQ6E2f2p2XZqUVNWzvgbJ7UfnwkqUMvGQYrF2pDhM3BV0ptK9zjaCPelV5VI0c=
+299,clozd.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF18Teh-ZGAdJRATSExWRCVTAKA0_1-6yjyRw1C2IqCnayZNdazXDWmCme0-0_b9yo0jDKVCu3psjtwBI1vQmQTOhswSboKbq575NUqBRIi_qKYRT5YSHPlTPt_0H0Xq9t-B_PYaVM7f41udV918ncSftqOpU2oyMxOW8NfxyR3sEeDSQdl_pXrUTk=
+300,clutch.co,B2B Directories & Reviews,1,1,1,1,1,0,0,0,Data Engineering,https://clutch.co/us/it-services/analytics?utm_source=openai
+301,codenexum.io,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://codenexum.io/?utm_source=openai
+302,codingem.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://www.codingem.com/best-conversion-rate-optimization-cro-agencies/
+303,coherentmarketinsights.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.coherentmarketinsights.com/blog/marketing-and-advertising/top-7-best-llm-visibility-agencies-for-b2b-brands-3839
+304,commercialduediligence.co.uk,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Commercial Due Diligence,https://commercialduediligence.co.uk/providers/?utm_source=openai
+305,complereinfosystem.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://complereinfosystem.com/blogs/best-data-engineering-consultant-firms
+306,consultancy.uk,B2B Directories & Reviews,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.consultancy.uk/rankings/2026/top-consulting-firms-in-the-uk-by-area-of-expertise-2026/cyber-security/amp-version
+307,consultingheads.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://consultingheads.com/en/experts/ma-due-diligence/freelance-commercial-due-diligence-specialist
+308,contrailrisks.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://contrailrisks.com/about?utm_source=openai
+309,conversionista.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiw3WhndGKlpobcTDFhMbvNg10IP6vIUmETQOT3OqpAI5p3Hc1RH76_M-03hJIOnjFNj4HYB1zIZCSUILs-GiJcncv-lyu-krhPof12zav8la9fJo16by78PNihJPYJ6fki2E1cvSlJ7qS4JloV8X0l_9C1C0=
+310,conversionwise.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://conversionwise.com/blog/10-best-conversion-rate-optimization-cro-agencies-in-the-us
+311,convertibles.dev,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://convertibles.dev/blogs/optimization/top-conversion-optimization-companies
+312,coyotewealth.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://coyotewealth.com/rankings/best-software-ma-advisors
+313,craftofgrowth.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://craftofgrowth.com/best-fintech-seo-agencies/?utm_source=openai
+314,credencys.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.credencys.com/data-warehouse-consulting-services/
+315,crowdstrike.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.crowdstrike.com/en-us/blog/mergers-and-acquisitions-cybersecurity-due-diligence/
+316,ctoaccelerator.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://ctoaccelerator.com/services/due-diligence-hub/best-technical-due-diligence-firms
+317,cyberaccord.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.cyberaccord.com/services/security-testing/penetration-testing?utm_source=openai
+318,cyberbuyer.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://cyberbuyer.com/categories/appsec
+319,cyberintelsys.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://cyberintelsys.com/api-penetration-testing/
+320,cybersecdirectory.com,B2B Directories & Reviews,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://cybersecdirectory.com/categories/security-consulting
+321,cyble.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://cyble.com/articles/best-brand-protection-companies/
+322,cyprus-mail.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://cyprus-mail.com/2026/11/19/reputational-due-diligence-firms-for-checking-business-partner
+323,danielakeju.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi_XSp4RAAkmkT8DmKjY1aN5haSykQkU7iziD9lKI3iD_DryqUno0hrZAKvL7bi-dhPbL7q87kBOxOOKD-YjfmXwZilzMseMFhOw6VNZcTSt3VQf5Ldqk3Ykav66SdH7PxAFNiXHvM0MLcc6bLlQ==
+324,darwinapps.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.darwinapps.com/blog/10-marketing-analytics-agencies-for-b2b-saas-2026-comparison/
+325,databolt.info,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://www.databolt.info/?utm_source=openai
+326,datasciencelab.nl,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://datasciencelab.nl/en/data-foundations/beste-data-engineering-bureaus/?utm_source=openai
+327,datatalksclub.github.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://datatalksclub.github.io/podwiki/wiki/analytics-engineering/
+328,datateams.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.datateams.ai/blog/data-engineering-consulting-services
+329,datatonic.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2FWMSEnQn961-ojell--4-SxhgeZzp7PJiLeCekqSZtEprD70C7_GBvhbFiL2nFLNy_uQcdROKPHdkyDKIdsPx8AVnlsRwdNTDTZKFhEsbIh7sVy54mujph3bKjCLSbLjkaGWnnRHLQ==
+330,dateonic.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrhhS0SCNVV1v5Nn11TkFvyDIhJtvm52c5Cos_OGCwvxs72coLFebLKJU_7wOYon7r1cgsZtM146FNpN76n4Rt4Z3qUE5fxHxyjHQmZzWio7sMeqop6hb-pS8Q-mOQPRQ-MYYJGnP152wVXvtC0Z0MgQ==
+331,ddd.consulting,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://ddd.consulting/?utm_source=openai
+332,decisionminds.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://decisionminds.com/articles/best-data-engineering-consulting-firms-us-2026-guide
+333,delvera.de,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2REhJK1iY7fEvyUVW5ilPa7z2pS3iGnBOc-KvmHI2mE0XrDvDyBmcPTKv5xPUJlW61fNjqPXjiaV8XEaEW2FKoeTspLkxmcqravpp8KKVH_5HOo-KajE-d5yAcVGmXL2fAlxqr0I=
+334,demanddrive.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.demanddrive.com/services/revenue-operations/analytics-data-management/
+335,dept.global,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGH0u9O9ewBCYQNZahpvrlWAHNCYLjt4f6MHVDhH-Ctt799LoGJOQMdMqSmY3ROQXOkctaw3p956kph5WFZRM_bxIVY8ryYgdcAh_bwE6EZ3A3fsQtcrr1vHCd7t8vXDwbW2jSmZZbi0K7t2jEpYoxhqk=
+336,digisoter.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.digisoter.com/about/?utm_source=openai
+337,digitalassets.avanade.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://digitalassets.avanade.com/api/public/content/mainframe-modernization-with-generative-ai-for-insurers.pdf?v=696b1229&utm_source=openai#page=13
+338,digitalhound.co,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://digitalhound.co/?utm_source=openai
+339,donely.ai,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://donely.ai/blog/best-red-team-companies
+340,dsecure.me,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://dsecure.me/en/api-pentest/
+341,du-zel.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://www.du-zel.com/
+342,dwhpro.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://www.dwhpro.com/?utm_source=openai
+343,e-cens.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZAYH0zH9_ExlxTZTtHNsLVi3zQPP97XEOvJAz1DLfJKolQjC2fgbfMT716EUkFD97bwXpbt5A5MAI8HEtE8dqQV4b2eotVe-gmoUswyLy1RCkdYOixjYNtimgAPEpBtlUsJLGW54=
+344,edgescan.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.edgescan.com/wp-content/uploads/2025/03/Edgescan-DS-PCI-Approved-103124.pdf?utm_source=openai#page=1
+345,einpresswire.com,Editorial & Trade Media,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD1vfTNmspz5HOvY2s6ofdj7ds-sQ9Nl0qjvszLZnMZ2a2mWvZ7wHzr7WQw-lDlnHN9RzrPSkynVwixe3t5une3QY-U-1aSrwxCjghoiv7Ow3Jp_MzB4Cm4uHRbx_DjYCzLacM9f9ecjuirMrKm0yhhoKEE7GtY3AxQWIpMHvgmxbWT32UZZlSFuUUSBjnu_F4R-e-4GvrK3ssQRpPsVbzU2o-YkQxjw7rriA6_lROpIFChcZuQqs5JaV9v9IwdA1Y0mvpMct2VqzpvK16PuNtkPo=
+346,elevatedmagazines.com,Editorial & Trade Media,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.elevatedmagazines.com/single-post/best-m-a-advisors-for-seo-agencies
+347,ellennaylor.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://www.ellennaylor.com/?utm_source=openai
+348,emerton.co,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Commercial Due Diligence,https://www.emerton.co/capabilities/mergers-acquisitions?utm_source=openai
+349,empyrealinfotech.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.empyrealinfotech.com/blogs/top-custom-software-companies-europe-2025
+350,enavi.co,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTbYUWS3yP2DLUzd4_xbDTQTzXJyv5vzPCpuxdEtcI4LH8L3bu4mEQqPx1r43c-zCNYKYTMTapI9opOHHGnHKc2V2xMoFFlj9dUWVlVcqnkbEp-tThvIA9MEyE-6MK2OSmbOm3tzzLOVcUDiJjScoLxkxtLJSuiJQz81Ky66KDIw==
+351,entrans.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.entrans.ai/hire-developers/dedicated-servicenow-developer
+352,escoss.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://escoss.com/?utm_source=openai
+353,eurodyn.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.eurodyn.com/services/bespoke-development-turn-key-projects/?utm_source=openai
+354,europeanbusinessreview.com,Editorial & Trade Media,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://www.europeanbusinessreview.com/the-20-best-b2b-seo-agencies-in-the-uk-2026-ranked-compared/
+355,exa.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://exa.ai/blog/commercial-due-diligence
+356,exacaster.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://exacaster.com/best-data-engineering-consulting-company-europe/
+357,ey.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.ey.com/en_us/services/strategy-transactions/cybersecurity-mergers-acquisitions-divestments
+358,eyefuladvisors.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3xGrp8JgL-7CRtDSjIlLIGe2REgC99cv3UjB_lyRFUM0GTcVdv_deivxjHO3Tjc34Ldq-3FOsm9zE824TK_Zc0VcTYi8zzPLpigDIXhQeWYo=
+359,featuredcustomers.com,B2B Directories & Reviews,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.featuredcustomers.com/services/online-brand-protection-services
+360,finacquis.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.finacquis.com/?utm_source=openai
+361,firebrand.marketing,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.firebrand.marketing/best-of-lists/best-geo-agencies-for-b2b/
+362,firstmotion.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg3SfhN4czJg_4F_D-BVAEmzZ9rOTtZsG_ZBQUcgx2XpmQGE1oOI_yb0QH1ny9YuxGhXIsS6VyF-XspTB4N_hIxYKJj-3VGud5Sn7tLl3G-t6CyTutEytvc33t-sWrFSeS
+363,fletchercsi.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERDTjEijsn2xaH4W3zO96obvQmPbgekwmJXfPyuRd3KViM97Mbop-WcPmfkdsVbYSMXBsVnjw_bnLwj6yFZ8rtJ87Myz4AmlHfrzhQUj8X_-fWZVGH3gXW0g==
+364,flippa.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZpIjW48yB01A9vqnmFVt4-WjymNbep2dHW4zL0B66hDhII9mObnElkhylgh-HAtJAwMedb7cAOGeNfVyiqxcH8JLTXGNfFjH1_SnnTNwY6yAEBb2EJjz-kUdMjLik_NuIzAmEZ-ItEB-cGMDr8uA887MM-pY=
+365,foresiet.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://foresiet.com/resources/knowledge-hub/digital-risk-protection-vendors/
+366,fortariscapital.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.fortariscapital.com/insights/how-to-choose-a-corporate-intelligence-firm
+367,fortintel.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.fortintel.com/services/corporate-due-diligence?utm_source=openai
+368,forvismazars.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.forvismazars.com/group/en/services/financial-advisory/crisis-disputes/third-party-due-diligence?utm_source=openai
+369,foundationinc.co,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://foundationinc.co/services/generative-engine-optimization-agency
+370,fticonsulting.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://www.fticonsulting.com/industries/private-equity/due-diligence-ideation-deal-support
+371,fuelonline.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://fuelonline.com/best-agencies/best-conversion-rate-optimization-agencies/
+372,gaincafe.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://gaincafe.com/blog/top-llm-development-companies-usa
+373,globalprivatecapital.org,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.globalprivatecapital.org/app/uploads/2018/01/EMPEA-Brief-Integrity-Due-Diligence-and-Directory.pdf
+374,globedetective.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.globedetective.com/modern-investigations-meet-osint-a-new-standard-in-intelligence-gathering/
+375,gogloby.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://gogloby.com/insights/best-llm-development-companies/
+376,gointrepid.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb7lLEDe51kIl8lkElUgZt8n5gUZ_VpF5HM8KX9Kx8xflqblTvQU-1m6YNBVY0qmsHGb0MUxOpJ8-n04XlhA0Uhc5xlFttDFDfWryxHMLUJev32I_M3ZqzNL51-yV91O-18rPHkPuEK5sniza1YvC0GFVK9_-AByMKd7fTjABanQxOO-MTNeAziv-dxiUSv3VOyKzj0pP6
+377,grizzle.io,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://grizzle.io/blog/best-generative-engine-optimization-agencies-for-b2b
+378,groupbwt.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://groupbwt.com/service/hire-data-analytics-experts/
+379,growpad.pro,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://growpad.pro/best-fintech-financial-services-seo-agencies/
+380,growthpartnerindex.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://growthpartnerindex.com/categories/b2b-growth
+381,growthspreeofficial.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.growthspreeofficial.com/blogs/best-boutique-b2b-saas-marketing-agencies-2026
+382,gsaglobal.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.gsaglobal.com/investigation-services/open-source-intelligence-osint-digital-investigations/?utm_source=openai
+383,guptadeepak.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://guptadeepak.com/guides/best-cybersecurity-consulting-firms-us/
+384,hashlogics.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://www.hashlogics.com/best/data-consulting-firms
+385,hexaviewtech.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.hexaviewtech.com/blog/top-10-legacy-modernization-companies-2026-list
+386,honeybadgersolution.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://honeybadgersolution.com/corporate-osint-due-diligence/
+387,howindustrieswork.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.howindustrieswork.com/management-consulting/players/private-equity-funds
+388,hso.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.hso.com/data-analytics/warehouse/
+389,hst.ie,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://www.hst.ie/services/data-pipeline-engineering/
+390,hubspotusercontent-na1.net,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNetHxkM85IlLPG4qghJwZ1CnBF6pF8kCr9NfM3CwvgxwXkw0r3Gd3folC8-9v5MH-Ss5i2Fahgc2mGKJKJsX57EC3PyG7AAe_WXCT1CPLAA5obxf3T_JBLyrIIayG2YMlsp_pO_iFdolpcwkpq0JY0vtPTUgROi_sWiJu6A741dnvHTdt1Bzz5y6_7CXgE7ggwSzq_LkAMgbc3w==
+391,huntrix.io,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://huntrix.io/services/webapp-security/webapp-pentesting/?utm_source=openai
+392,ibm.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.ibm.com/consulting/application-modernization?utm_source=openai
+393,icebergiq.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE800qZXlQqkK7fVJUfkuGPVf_idExFybr7QNL1qC_sWQjqHJbcSpVsnLvcXGpg-FnmO8DNK7Sghj_ZHjuLlOtE0qrxrL8uOp-IPEoFCHl
+394,icoda.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://icoda.io/blog/brand-protection-companies/
+395,icreativez.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.icreativez.com/global-leaders/20-leading-technical-seo-engineering-strategy-firms-2026.html
+396,idealink.tech,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://idealink.tech/blog/best-custom-software-development-companies
+397,idealsvdr.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://www.idealsvdr.com/blog/due-diligence/due-diligence-consulting-firms/
+398,improving.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.improving.com/thoughts/data-integration-engineering-companies/
+399,inferenz.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://inferenz.ai/blogs/top-10-data-engineering-companies-in-the-usa/
+400,infosightinc.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://infosightinc.com/web-application-api-penetration-testing.php?utm_source=openai
+401,inoxoft.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://inoxoft.com/blog/best-custom-internal-software-development-companies-in-the-usa/
+402,inside-data.ch,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu-4_lnJABu6K7r_-BXPISAKcvQTP0RUrbkWT_XMxdVmNC_Qn1SfKoHo7aaymvcD_w2MJTDlzXV3BYXA7sjC0EdrgdVnpyj5YCEBi_2EZRav7lNCyGjhebei5ocdpacQA09U6gjX53hZlVfEkgFQIWzg==
+403,intelligencex.org,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://www.intelligencex.org/en/services/web-application-penetration-testing
+404,intelvision.pro,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://www.intelvision.pro/blog/best-software-project-turnaround-consulting-firms-in-europe/
+405,intercode.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://intercode.com/llm-info?utm_source=openai
+406,intigia.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.intigia.com/technologies/functional-safety/?utm_source=openai
+407,intuz.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.intuz.com/blog/best-ai-app-development-companies-in-usa/
+408,ipsnews.net,Editorial & Trade Media,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://ipsnews.net/business/2026/12/05/best-geo-agencies-to-consider-in-2026-a-six-company-shortlist/
+409,ipullrank.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJjhzRWcyd-zfQ-xjLu3-OCVePZXN5y8ivxf_YIJ-B7xDJ2d-dmR0PdMCkYWQNG6JZrHGDa1sXmQj__1Wq-y4jP7gyJ9oCjmos8AidQWebVMqZx0JcF-Xx_GXKT8UAZyZkeQmcGcrUiuLdSqYyW6z_xU9humKL0gyV2e6o1ezMJQoPKWv36M6nHRSS
+410,iqnetwork.co,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://iqnetwork.co/best-expert-networks/?utm_source=openai
+411,ismsdirectory.com,B2B Directories & Reviews,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://ismsdirectory.com/grc-services/framework/iso-27001/europe
+412,itemis.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.itemis.com/en/?utm_source=openai
+413,itsupplychain.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://itsupplychain.com/best-b2b-seo-agencies/
+414,janbask.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.janbask.com/blog/top-ai-consulting-companies-us/
+415,joinmassive.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.joinmassive.com/blog/osint-market-map
+416,k2integrity.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.k2integrity.com/wp-content/uploads/2023/11/K2_InvestmentDueDiligence_v2.pdf?utm_source=openai#page=2
+417,kerneladvisory.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://kerneladvisory.com/about
+418,klue.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7WZPvZmOi72rNFOHY-Ry5cZW-cExsU4Moq4ROdqgwSvV9F6yo8j80VvpFkQVaKF9MnA9k82ppYwnEodRXvp1Y43anwRCZvxUTpGbXPCC7Cc6kRVkMJQjoKRgmCUANSw==
+419,kompyte.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElo16WjTaY_fTuvSE8LG-IzP3HFzE87UdsrXNKS9Ia01aGJfqq2JFX9Uj2smuLb0bzpLBhUnVYabQeuXKm74PJYt5jhWfKrg3VIR4iMQ==
+420,lbmc.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://www.lbmc.com/blog/pre-loi-due-diligence/
+421,leapfrogbi.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://www.leapfrogbi.com/blog/data-analytics-consultant/
+422,lemon.io,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvursNYlKxCJJ_hTiPOwXeS4Mp-3RrFIuhwCX79MncOvA7gM6oY927OmjdUEwV2JlLKBXx_CNypgb8M1yu0ZBjHVGaX94gxCVd5q5Xv9_-HBRQFt-Mj_3C5J1G4rX-fD6bCXSAQw==
+423,leobit.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://leobit.com/blog/top-custom-software-development-companies-in-europe/
+424,lineardesign.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8sPtHHfuu7IrYm37yg0OylGPNvRn8t2TIOylhOF4ExDb2RknH4XmFqkfrGdxFI9RYtMoDlh0rbWixRcZjOPKH4u4Wz-7gFLhDhjimMXb9IP0sGSVpjtzKnFdPqXqytjkATxSZgdncfpMztnZG4VQ0Ig0bOg==
+425,link-assistant.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://www.link-assistant.com/rankdots/blog/best-technical-seo-agencies.html
+426,linkpanda.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://linkpanda.com/best-cro-agencies/?utm_source=openai
+427,litslink.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://litslink.com/blog/top-nlp-companies
+428,livmo.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://livmo.com/blog/saas-ma-advisory-firms/
+429,lucentinnovation.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.lucentinnovation.com/resources/it-insights/data-analytics-consulting-companies
+430,lumay.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.lumay.ai/blogs/top-ai-automation-solutions-companies
+431,maddocksinsight.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.maddocksinsight.com/?utm_source=openai
+432,madx.digital,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://www.madx.digital/learn/geo-aeo-agencies?utm_source=openai
+433,markacy.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Commercial Due Diligence,https://www.markacy.com/diligence-deals/?utm_source=openai
+434,marketingarsenal.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://marketingarsenal.io/technical-seo-agencies/
+435,marketresearchfuture.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://www.marketresearchfuture.com/reports/threat-intelligence-market/companies
+436,markwideresearch.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Competitive Intelligence,https://markwideresearch.com/win-loss-analysis-service-market
+437,medium.com,Community & UGC,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG-sJinPniw7nL-soxHBHWasXwY752CpPgAcT-ctR7jfgSouWCaYvO0NAuM3n36829p9D1X8ZNR-6yBPR0bcKgBWhD01mV0M8Phck7BHanBGUZuCWmxzI8zW_O0OTvPUPw0T1aBQcyJBdoX-ClyKDvoyOu_PVKAKBNmsuka6ksJNjbB1bbCBw=
+438,mersel.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu-1vBCVVnjuRO0BsrirXUqqYxJP7JtqEJc_wEokf2JykIwNXazxXYan9NLWbTv1ivn_Utl-u5Le3qhkKRqILZzjLiKaPyiV5nHzUV1rRLp0PWmnXH_JakDlHyx-mbStss_AjBc8Z1OL9H
+439,miloszkrasinski.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://miloszkrasinski.com/10-best-generative-engine-optimization-geo-agencies-for-b2b-tech/
+440,mki-global.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://www.mki-global.com/our-methodology?utm_source=openai
+441,momenticmarketing.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://momenticmarketing.com/case-studies/on-demand-b2b?utm_source=openai
+442,mphasis.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.mphasis.com/home/our-approach-new/modernization.html?utm_source=openai
+443,mv3marketing.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://www.mv3marketing.com/results/?utm_source=openai
+444,nardelloandco.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://nardelloandco.com/our-capabilities/due-diligence/third-party-agents-intermediaries/
+445,nardelloandco.ukiedev.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://nardelloandco.ukiedev.com/our-practices/reputational-due-diligence/?utm_source=openai
+446,navsoft.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.navsoft.ai/blog/top-ai-consulting-companies-usa/
+447,newtec.de,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.newtec.de/en/capabilities/development?utm_source=openai
+448,nexa-secure.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.nexa-secure.com/Nexasecure_Company_Overview.pdf?utm_source=openai#page=1
+449,nexusexpertresearch.co,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://nexusexpertresearch.co/venture-capital/
+450,nexuswebsecurity.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://nexuswebsecurity.com/security-service/vapt/?utm_source=openai
+451,ninjapromo.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://ninjapromo.io/top-cro-agencies
+452,nogood.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://nogood.io/blog/cro-agency/
+453,notveryprivateequity.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.notveryprivateequity.com/diligence-firm-vs-growth-execution-firm/
+454,obilityb2b.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://www.obilityb2b.com/services/generative-engine-optimization-geo/
+455,octopusintelligence.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://www.octopusintelligence.com/win-loss-analysis-services/?utm_source=openai
+456,olivinemarketing.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://www.olivinemarketing.com/competitive-intelligence
+457,optyv.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://www.optyv.com/best-ab-test-development-agencies?utm_source=openai
+458,orrjo.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnSVA6A5JHa3EcwzPqBoIWoT4nsjgif2hSH0Zg_IrNq2ReWaDOpYv-yXk7tFrnzDd4YQvnectj-Z-w-8hKfJNLC6df2mC9gRe_v-fwsqUtWL1R7jMW1hXZ1_UOjjlstp1WktzpegE83vMNiBZej2R4
+459,osint-central.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://osint-central.com/for-companies/
+460,osinto.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.osinto.com/investigations-and-intelligence/
+461,outreachbloom.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://outreachbloom.com/geo-agencies
+462,parameter.ai,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://www.parameter.ai/blog/penetration-testing-companies
+463,parse.gl,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://parse.gl/topics/market-intelligence-tools-for-enterprises
+464,partneresi.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.partneresi.com/emea/
+465,peony.ink,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://www.peony.ink/blog/best-tech-ma-advisors
+466,persistent.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://www.persistent.com/wp-content/uploads/2025/01/report-data-science-and-ai-services.pdf?utm_source=openai#page=21
+467,phraseit.agency,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8jz6VLsdc5rspbwwiMFbNuOu_ohUIr4L9LwyEvawjMTdhjyf6_UOA4xay2d8k8V4uPd75nDkCbdkUd6M5P4pfuFr0Oq0ub94-EmhhqmP4KvFsB8ye3yVhQIR5wu7D4mwJDKakQPZkwxf4dFRIXQ==
+468,pixelmatters.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtluMR6qGU5sbYoNk-E3Y0bKibKsupTtmGyG64jtnN81Muaho_iWIVLHWLyOvN05M48_6m20zRbZkM8quJE5T4Pn4qnKwC34cx-l-zBsfdA-9yoBJzu_R3T_vfMwHag6QkCGeCi_RggoGfCLehSMy7HIG0
+469,planetai.org,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.planetai.org/?utm_source=openai
+470,pmsi-consulting.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://pmsi-consulting.com/
+471,portable.io,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZll9uO7LteZkvV-obFUnXE-q66LlipWs8mFNW0iGSvaVUMUTw3XTNxi8Urqm8eBzrDUmDvLkjXx8vKTdHndV9jYqqYDAIwwMTgIHzn_UbbntOXUZ8f5_5KGqOMP86tyKnmQ6daheQLkM=
+472,position.digital,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.position.digital/blog/best-saas-seo-agencies/
+473,powerbiconsultingservices.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://powerbiconsultingservices.com/top-machine-learning-consulting-companies-smb/
+474,powergatesoftware.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://powergatesoftware.com/tech-blog/top-rated-firms-that-specialize-in-building-custom-ai-agents-for-enterprise-automation/
+475,praetorian.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.praetorian.com/security-101/ma-cybersecurity-due-diligence/
+476,prescient.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,OSINT & Investigations,https://prescient.com/about/?utm_source=openai
+477,primis-talent.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://primis-talent.com/blog/2026/06/data-engineer-vs-analytics-engineer-vs-data-scientist-which-do-you-need
+478,prnewswire.com,Editorial & Trade Media,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFDl8qR-Kekv2CFxGsZr5XPy-LKow3LdY-nlCGnddcje_LenWI0bL4mavCoGLbfkXHY-mcPb1IHqSKH0v8pNyOGp_yLyfmGfz7vsZGsKvfsALi6Az9TahnZK6mG4ZL7YR1HFar1eDAtFBFO03rVI5-ks2EH0NS0QMIdjBQohJTMA0qaKCoFaWE8kkNwoHbDPyHAJckVJkRQxnaSXKCOVD9HZz5CKhLGWhuGExb-Hz1EiVHnhrzZRI6iRqYzdIUqACUtwLyNjkiR68S78sg2BkO5g==
+479,prospeo.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://prospeo.io/s/competitive-intelligence-services
+480,protiviti.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.protiviti.com/sites/default/files/2022-06/Protiviti%20Application%20and%20Software%20Security.pdf?utm_source=openai#page=1
+481,provendiligence.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://provendiligence.com/?utm_source=openai
+482,querybridge.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://www.querybridge.com/services/measurement-engineering/experimentation-ab-testing/?utm_source=openai
+483,raftlabs.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbIdu55qCVmesGWuy_BYDU_ad5SFECcHD3CBd2210wN4wnBQfy8gNt4i-cOhPi-9r7KblfbsGSOfacxbZSmq6BTJmyPzTBIWyb7FTA4bdF015Og23zPeH2OBGAIwsSioyU6m-vaYCd-aL18nfMlOIQzw==
+484,raise.zaidwoodcapital.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://raise.zaidwoodcapital.com/big-4-advisory-alternatives-for-growing-companies/
+485,ravlexo.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://ravlexo.com/resources/blog/top-ecommerce-cro-agencies?utm_source=openai
+486,recosint.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://recosint.com/services/corporate-osint/
+487,reddit.com,Community & UGC,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrfNy8d0NPsy9eSQrRUXe3RBAAWG24fzbPyFQeSoHXbTa-vDTuifk9J0TIzbOoOlGbcxCjRCs3TriKXfI0TvKGsBPUTsKuyge-Y6S81K_ZuBQUnTGklIfJ7rLwYl-OlnbrCW5qg91gpmQZ0BZXXaN6NoeqvBAR2XcaWMLRe-flxmWthw01aBboys9k_6JxWBh3w3slMq8F3CNFnXgDw2jGjZ9xtJK7tw==
+488,reenbit.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Data Engineering,https://reenbit.com/15-top-data-analytics-companies-best-for-business-growth/
+489,relievedgroup.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://relievedgroup.com/en/services/osint-investigation-en
+490,remarkable.global,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYfIsEhWGZmYRyEgbJ42BZ_uG6i76XGX4bVFqu_Lf_WxAx3iLG-G5B3eX1K1h1AhdzftBdgeJPwJFQP2IV7kbowq4qazEJuzaHWdxQYUbAhwg_xOsp-5OYqCfGppeYTf5Fhg7aC4KzKhdalUK7-FygT1NMZMRXoA==
+491,rene-dhemant.de,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://www.rene-dhemant.de/en/?utm_source=openai
+492,ressellteam.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.ressellteam.com/
+493,revenuebase.ai,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Commercial Due Diligence,https://revenuebase.ai/companies/browse/due-diligence-consulting-firms
+494,riskadvisory.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://riskadvisory.com/services/due-diligence/
+495,roadtooffer.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.roadtooffer.com/blog/top-private-equity-consulting-firms
+496,rsunbeatsoftware.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://rsunbeatsoftware.com/top-custom-software-development-companies-europe-uk-portugal-2025/
+497,runpivot.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,CRO,https://www.runpivot.com/cro-agency?utm_source=openai
+498,s1.q4cdn.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://s1.q4cdn.com/209931665/files/doc_downloads/2024/Keynote-Identifying-Your-Stock-s-Critical-Factors.pdf?utm_source=openai#page=12
+499,saasinsight.io,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.saasinsight.io/list/best-cloud-security-assessment-firms?utm_source=openai
+500,safetygence.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://safetygence.com/?utm_source=openai
+501,saffronedge.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.saffronedge.com/blog/best-generative-engine-optimization-services-agencies/
+502,sagemarketing.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.sagemarketing.io/blog/b2b-growth-marketing-agencies/
+503,sandlerdigital.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq9Ns9CJM330NgXCWxqmhz0y3SOj0h8CBdR8UCiY6xVPR6lmsdZ0ejzWz2b9qQKfC-ZNkB4xupYl5TBAuJBuj15qPykEc6dqrJBG9GSoPiHgZ6C2qPM_hwGYAux9vvGblJMIQR5L6mIoOwPDTwXYs-cJusMLndyJ_R6YVO
+504,scalerrs.co,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWAMqZVjwYKQkAWH50AqqCVwQnUMv0mQU8GgZge3LWuefA2BKfuZp5XqFJRBEPkkQ4KCdbd-2lXUgpGTMyjAxpIwjuVyOOp95Ue8-WEDQ_IeUPqEcf7S9_sS3cbycxQw0P2GXjNeXpW3Y8jZ8=
+505,scaletheory.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.scaletheory.ai/blog/ai-seo-agencies
+506,scnsoft.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.scnsoft.com/application/modernization?utm_source=openai
+507,sec.gov,Reference & Official,1,1,1,1,1,0,0,0,OSINT & Investigations,https://www.sec.gov/about/reports-publications/investorpubsfivequestionshtm?utm_source=openai
+508,sectorial.io,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Competitive Intelligence,https://sectorial.io/resources/blog/market-research-providers-compared
+509,sectorpunk.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Software & AI Development,https://sectorpunk.com/en/rankings/best-custom-software-development-companies-europe-2026
+510,securityboulevard.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://securityboulevard.com/2026/08/best-penetration-testing-companies-for-saas-startups-2/
+511,sedulogroup.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2S5IuNPcoJ2WxV26cay179-6QYCM3mMj6u8tk1l7GSCGhWNgM5_VQ7A8FsG4M7B0SnLYrUwBVlGL9Xk2eLf_4BdM_mo9YHpzB9SRMWRc9KRi95EcgcXXupWp_F89v7bc0XnqQnri6Ag==
+512,semafor.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.semafor.com/article/07/11/2025/how-a-generic-sounding-tech-job-will-transform-ai
+513,seos.co,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://seos.co/rankings/industries/best-fintech-seo-agencies/
+514,seoworks.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://www.seoworks.com/lists/20-best-technical-seo-agencies-2026/
+515,seranking.com,B2B Directories & Reviews,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAMC8mavrj-IyoMlNmPMpU1MIDoN0PFJn3NqmixcyztORJJcU6G4fBUUVvmK92RDTTQe9uoQxtA5VRGyt3oqXwZKg3rQ_ERLxdjJm-AKPwHd5RHdnG6TiNS7negPhgBvKZSzGdERYo_HOtSYGKLg==
+516,sganalytics.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Competitive Intelligence,https://www.sganalytics.com/blog/top-10-b2b-market-research-companies-in-us/
+517,shadowdragon.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://shadowdragon.io/resources/how-to-conduct-an-osint-background-check/
+518,shila.so,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://shila.so/blog/conversion-rate-optimization-agency
+519,sigmadax.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://sigmadax.com/service/osint-investigation/
+520,silverwars.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://www.silverwars.com/osint-services/
+521,smallbusinesscoach.org,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqZCpPcv9b81uY8C1WU9GocN6dhU-bQVZwYYWFXpIn_3eiLm7QY01Op_d5Oa-gX47UDexfyKTGkmrpJy32s28j3p53Uz9BcbLOboVsIP2OvZbknrHmBzqWcMs-2WhJmIagnZhOEz2unA_BH9GpCqOV0b_1bduQuwPEWda8VA58nQCVokcpWRhcysuQTtYv
+522,smartbusinessrevolution.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://smartbusinessrevolution.com/best-geo-agencies-b2b-2026/
+523,socradar.io,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://socradar.io/blog/top-mssps-uk-2026/
+524,soreno.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWaCmP0EHiE4pj1u_7qdZiMr2mwsXQf1gCGeWVWY2t1pUARpIo4MLQIGVH9zOMN59hP3cQeeIHbcW6CB8cA5vDN6shE0EbhVSU-UwkcVwAJhvy9BnpngY9NGz03nmanGSxylI4-iwPKBgucBbcFdW9
+525,sortlist.com,B2B Directories & Reviews,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://www.sortlist.com/seo-consulting
+526,spacened.nl,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.spacened.nl/wp-content/uploads/2024/06/Onepager-TriOpSys-V2.pdf?utm_source=openai#page=1
+527,spd.tech,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Data Engineering,https://spd.tech/data/data-engineering-service-providers/?utm_source=openai
+528,spektr-security.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://spektr-security.com/penetration-testing/?utm_source=openai
+529,spr.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://spr.com/capability/cloud-enablement/data-warehousing-services/
+530,stacktitan.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.stacktitan.com/blog/best-penetration-testing-companies-financial-services-fintech?utm_source=openai
+531,stonegateadvisory.uk,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.stonegateadvisory.uk/?utm_source=openai
+532,stoneturn.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://stoneturn.com/service/investigations-intelligence/investigative-due-diligence/
+533,stratabeat.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://stratabeat.com/best-b2b-seo-agency/
+534,strategycase.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://strategycase.com/lek-consulting/
+535,strativera.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,B2B SEO & AI Search,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZzqf7B6GY2JMqBdqNIlSaoC2upN43_5DYJOq8i2pqX_PkYN_rWwTL3MiE20Mi_UN5stDHMhyt-1xAhuZarZcR0gwOJdTT5rkNT-wlYtJ5Pk-pfTp0-cLU1-n1Vs8anzrA8l_kSM67tFPu-iL46uKmliYknkXur8zOObik
+536,stxnext.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Data Engineering,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq9iOkTfnhvrXZH7qFzoLEKi6ihVUFHCJwLzV0_xjkOofZH81vBCFTd-rrcmjlFTck9hUQrl-i1Vco-nTl8BS-2Ft38R1agL5OhtTZnUKHEH2LY3Pzh0KJnsr-IhN-xkb5M7LeFlRxAJJJ8s4rpBK8siCImLKyuek=
+537,sutherlandglobal.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.sutherlandglobal.com/capabilities/application-services?noredirect=en_us&utm_source=openai
+538,suzanne-sabroski.squarespace.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://suzanne-sabroski.squarespace.com/s/Paying-Attention-to-Win-Loss-Analysis-SCIP-CI-Magazine-Fall-2018.pdf?utm_source=openai#page=4
+539,taiwannews.com.tw,Editorial & Trade Media,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx7bl8F8olESscrgtPaOgh95IiEecBxxYFocDoROXYIXT5njhFonExmQ9s140LXvhqsS6awwFiWR8Tmz-fIWKqgjvrM8-ZAmuk3D9YZABQKJ7KR9Aedkdpb3Tt8zLlpkhtLw==
+540,techfundingnews.com,Editorial & Trade Media,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr7XJNRTt2A4GNTi30Ay9w2tNwB4mj_bnfyZVOT3K89zh09aS91kzuUfd_I0_XE86R8xn6ZUfxdulU5Fzf_6T5kH67l94CXfkpLpUk2XYM1FWQbbG3vBide6yTqdgZ5pDjfYvc3rbacvaWTpJtRVJ_hfC0YM8g06U4KN6Gu-k3XHHpmh2EwYBRgu_fGK9TuRjFQL0XqWpvxg==
+541,technource.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.technource.com/blog/top-legacy-system-modernization-companies/
+542,techvendorindex.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://techvendorindex.com/services/technology-due-diligence/
+543,tekrecruiter.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://www.tekrecruiter.com/engineering/data-engineering
+544,testdevlab.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.testdevlab.com/blog/best-10-security-testing-companies-in-2026-top-picks
+545,tevelis.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuWwZatUSh5P2zOUN0jmQ5Kwu-rmticb_-W0iTKd6xS56fiIEgPg4_Pl0iYlLWr_W0D7MNm6wvOvNYwAVPTvpXXlElcsosNlPTtP8E-Y2lbsIXBpQFDMB28p5sAA==
+546,theananyagroup.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://theananyagroup.com/approach/?utm_source=openai
+547,thebetterwebmovement.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://thebetterwebmovement.com/technical-due-diligence-firms-7-providers-compared/
+548,thecmo.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,OSINT & Investigations,https://thecmo.com/services/brand-protection-companies/
+549,thedataprism.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcN3Dhl7xxbruatggVyUMuz2BOAfLnsVSkhjVHOfOKIrxmDKi_dybUxG8gVYxmcaW0YWtcCqfL4Oim8hRzrKb34pBTqGkyhl4Rn1v2d8GbO-uGhmXmODN5TbGjbUeQwII9GBykd90S7ApyhUYC5y-KFv0wDBOrEWiXCEfxNBuOMdD7zZVL7oMeKB8hKg==
+550,theenterpriseworld.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://theenterpriseworld.com/b2b-saas-seo-agencies/
+551,theexpertroster.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://theexpertroster.com/locations/united-states
+552,theexpertstandard.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://theexpertstandard.com/marketing/conversion-rate-optimization/
+553,thegood.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://thegood.com/insights/best-cro-agencies/
+554,themindstudios.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://themindstudios.com/blog/best-legacy-software-modernization-companies/
+555,theosintroom.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,OSINT & Investigations,https://theosintroom.com/
+556,thewebsiteflip.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://thewebsiteflip.com/business-acquisition-guides/quality-of-earnings-qoe-providers/
+557,thewindmark.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://www.thewindmark.com/blog/cro-agencies-b2b-saas-2026/
+558,thinklytics.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://thinklytics.com/industries/technology-saas
+559,thoughtworks.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.thoughtworks.com/en-us/what-we-do/legacy-modernization?utm_source=openai
+560,threatngsecurity.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.threatngsecurity.com/pre-acquisition-cybersecurity-due-diligence
+561,tkxmedia.com,Editorial & Trade Media,1,1,1,1,0,0,0,1,B2B SEO & AI Search,https://tkxmedia.com/resources/blog/best-technical-seo-agencies/
+562,trilightsecurity.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://trilightsecurity.com/index.php/api-penetration-testing-services/
+563,trueaicode.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENBl3ldeHiyPUNgRPv76A1r_LBuXUu9nAyghCabGIAeS0WNSeD-pDXizh_zggLEcVgqKkYvVc3-yNJ608P4chpeYYWXbwd6Rz70qDhseiYey5DZbbDSWijg4ZYQ7HUNiudKfdwwwvNl6tAiiw04OW4rxbE54dT_YVzzHdH
+564,tryseo.de,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://www.tryseo.de/en/about-us/?utm_source=openai
+565,ukad-group.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://ukad-group.com/services/data-engineering-big-data-solutions/
+566,underdefense.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Cybersecurity & Pen Testing,https://underdefense.com/blog/penetration-testing-services/
+567,upwork.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://www.upwork.com/hire/enterprise-software-developers/us/
+568,use-tenth.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Commercial Due Diligence,https://use-tenth.com/resources/best-digital-marketing-due-diligence-firms-private-equity/?utm_source=openai
+569,ventionteams.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://ventionteams.com/services/legacy-app-modernization?utm_source=openai
+570,veriten.co.uk,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.veriten.co.uk/?utm_source=openai
+571,verticality.co,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://www.verticality.co/generative-engine-optimization-agency/?utm_source=openai
+572,victorious.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Commercial Due Diligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWqqksnizE9-XdtplWrG8SaKVvidIL-EaAF_anqC7-OyDM2UtXZM7zPMfJjPH97GJRrac2Rp5eOgFsQDYKMIJXplixlf6Aa4bXz0RwaYMHlqJZQuLqDFCnv7-NlgOr_jmquLIN5drC89GopvwMEzuGh-C83InqJ_gU6A==
+573,visibility.partners,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,B2B SEO & AI Search,https://visibility.partners/services?utm_source=openai
+574,voc-research.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,Competitive Intelligence,https://www.voc-research.com/b2b-customer-win-loss-analysis-services
+575,vodworks.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://vodworks.com/blogs/top-data-engineering-companies/
+576,vona.eu,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www.vona.eu/en?utm_source=openai
+577,wakaconsulting.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://wakaconsulting.com/service/cybersecurity?utm_source=openai
+578,wantstats.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Competitive Intelligence,https://www.wantstats.com/advisory-and-business-consulting?utm_source=openai
+579,wearepresta.com,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,CRO,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvZSh9SjX-huzVVA_iRlRQqYnG-yNTkbEVikCPw7P5xDxooCE3tIQPvS3dEV-_RfyRGRGBaO7XZU61VN1lF2wTNbA-SusE12qa0bp_Vyr2g4m0Ezhe0EzlLMWGzVpUCKp4Q1TeEw==
+580,websiteclosers.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Commercial Due Diligence,https://www.websiteclosers.com/resources/best-m-a-advisory-firms-for-digital-agencies/
+581,websolutionsca.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,CRO,https://websolutionsca.com/blog/conversion-rate-optimization-consultants
+582,wellows.com,Consultancy & Vendor Sites,1,1,1,1,0,1,0,0,B2B SEO & AI Search,https://wellows.com/blog/technical-seo-agencies/
+583,wentwith.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Competitive Intelligence,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmwTZdRdgSYtt4KYl2epg6ireGNJ6eihrIchWRnZ2mLJe2_QpmMU41QLMIt56-wiVjQJ2jtx8Od0J5ht9YkLDJl0vxImWMtTEk9jZo13A1ujwkD6hAz70HZpmsAbXAOhxZCH2EOgS2n8mS2A==
+584,weunveil.ai,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://www.weunveil.ai/?utm_source=openai
+585,winder.ai,Consultancy & Vendor Sites,1,1,1,1,0,0,1,0,Software & AI Development,https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYjgz4wOBmH6duEka2a8cptAn_7daOFP3rekfNHbhutT4wPEv12bBDoIJuuyypYI2G61YOWk0KUyEzI0KtpddnBiE9-bP-4eCQrrBgr3i_EcwX8Y6ezzhxwkdhi2jW4S7v
+586,wishtreetech.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://wishtreetech.com/blogs/data-engineering/databricks-consulting-partners/
+587,worknest.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://worknest.com/us/secure/web-application-testing
+588,www2.paloaltonetworks.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://www2.paloaltonetworks.com/unit42/assess/mergers-acquisitions-cyber-due-diligence?utm_source=openai
+589,x2con.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Software & AI Development,https://x2con.com/?utm_source=openai
+590,xcelacore.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://xcelacore.com/best-data-engineering-consulting-firms/
+591,yusmpgroup.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,https://yusmpgroup.com/comparisons/best-ai-consulting-firms
+592,zelvin.com,Consultancy & Vendor Sites,1,1,1,1,1,0,0,0,Cybersecurity & Pen Testing,https://zelvin.com/application-penetration-testing?utm_source=openai
+593,ziprecruiter.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Software & AI Development,"https://www.ziprecruiter.com/Jobs/Internal-Developer-Tools-Software-Engineer/-in-Boulder,CO"
+594,zoolatech.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Data Engineering,https://zoolatech.com/blog/data-engineering-companies/
+595,zymr.com,Consultancy & Vendor Sites,1,1,1,1,0,0,0,1,Cybersecurity & Pen Testing,https://www.zymr.com/blog/best-penetration-testing-companies

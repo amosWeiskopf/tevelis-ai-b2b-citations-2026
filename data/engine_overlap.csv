@@ -1,0 +1,7 @@
+engine_a,engine_b,shared_domains,union_domains,jaccard_pct
+ChatGPT,Claude,23,341,6.7
+ChatGPT,Gemini,16,265,6.0
+ChatGPT,Perplexity,34,415,8.2
+Claude,Gemini,11,274,4.0
+Claude,Perplexity,69,384,18.0
+Gemini,Perplexity,16,354,4.5
